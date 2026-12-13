@@ -1,7 +1,7 @@
 url: https://prod.matchain-client-gateway.keypersafe.xyz/health/ready/
 status: up
 code: 200
-responseTime: 330
-lastUpdated: 2026-12-12T23:05:18.288Z
+responseTime: 167
+lastUpdated: 2026-12-13T23:05:28.148Z
 startTime: 2025-07-01T10:59:14.383Z
 generator: Upptime <https://github.com/upptime/upptime>
