@@ -1,7 +1,7 @@
 url: https://prod.eden-client-gateway.keypersafe.xyz/health/ready/
 status: up
 code: 200
-responseTime: 314
-lastUpdated: 2026-12-16T23:04:48.698Z
+responseTime: 274
+lastUpdated: 2026-12-17T23:05:07.119Z
 startTime: 2026-01-09T20:00:32.685Z
 generator: Upptime <https://github.com/upptime/upptime>
