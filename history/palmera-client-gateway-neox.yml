@@ -1,7 +1,7 @@
 url: https://prod.neox-client-gateway.keypersafe.xyz/health/ready/
 status: up
 code: 200
-responseTime: 302
-lastUpdated: 2026-12-28T23:04:31.711Z
+responseTime: 233
+lastUpdated: 2026-12-29T19:25:11.711Z
 startTime: 2025-01-23T17:33:54.568Z
 generator: Upptime <https://github.com/upptime/upptime>
