@@ -147,19 +147,20 @@
     "url": "https://prod.matchain.keypersafe.xyz/check/",
     "icon": "https://icons.duckduckgo.com/ip3/prod.matchain.keypersafe.xyz.ico",
     "slug": "palmera-tx-service-matchain",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 220,
-    "timeDay": 339,
-    "timeWeek": 250,
-    "timeMonth": 256,
+    "timeDay": 234,
+    "timeWeek": 235,
+    "timeMonth": 252,
     "timeYear": 227,
     "dailyMinutesDown": {
-      "2026-02-16": 95
+      "2026-02-16": 95,
+      "2026-12-29": 2
     }
   },
   {
@@ -167,19 +168,20 @@
     "url": "https://prod.matchain-client-gateway.keypersafe.xyz/health/ready/",
     "icon": "https://icons.duckduckgo.com/ip3/prod.matchain-client-gateway.keypersafe.xyz.ico",
     "slug": "palmera-client-gateway-matchain",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 216,
-    "timeDay": 245,
-    "timeWeek": 248,
-    "timeMonth": 262,
-    "timeYear": 221,
+    "timeDay": 189,
+    "timeWeek": 234,
+    "timeMonth": 257,
+    "timeYear": 220,
     "dailyMinutesDown": {
-      "2026-02-16": 95
+      "2026-02-16": 95,
+      "2026-12-29": 1
     }
   },
   {
