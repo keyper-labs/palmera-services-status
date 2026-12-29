@@ -42,10 +42,6 @@ sites:
     url: https://prod.neox-t.transaction.keypersafe.xyz/check/
   - name: Palmera Tx Service (Somnia Testnet)
     url: https://prod.somnia-testnet.keypersafe.xyz/check/
-  - name: Palmera Tx Service (Matchain)
-    url: https://prod.matchain.keypersafe.xyz/check/
-  - name: Palmera Client Gateway (Matchain)
-    url: https://prod.matchain-client-gateway.keypersafe.xyz/health/ready/
   - name: Palmera Tx Service (Hedera Mainnet)
     url: https://prod.hedera-mainnet.keypersafe.xyz/check/
   - name: Palmera Client Gateway (Hedera Mainnet)
